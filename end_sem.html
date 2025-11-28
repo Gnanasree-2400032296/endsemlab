@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Info – Static Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: white;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            max-width: 980px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .college-card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .college-card h2 {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        .info {
+            margin-top: 10px;
+            color: #555;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 15px;
+            background: #4f46e5;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <div class="title">College Information</div>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- College 1 -->
+        <div class="college-card">
+            <h2>KL University</h2>
+            <p class="info">Location: Vijayawada, Andhrapradesh</p>
+            <p class="info">Established: 1958</p>
+            <p class="info">Type: Deemed to be University</p>
+            <p class="info">Courses: B.Tech, M.Tech, PhD</p>
+            <p class="info">Rating: ⭐ 4.8/5</p>
+            <a class="btn" href="https://www.kluniversity.in/" target="_blank">Visit Website</a>
+        </div>
+
+        <!-- College 2 -->
+        <div class="college-card">
+            <h2>NIT Warangal</h2>
+            <p class="info">Location: Warangal, Telangana</p>
+            <p class="info">Established: 1959</p>
+            <p class="info">Type: Public University</p>
+            <p class="info">Courses: B.Tech, M.Tech, PhD</p>
+            <p class="info">Rating: ⭐ 4.4/5</p>
+            <a class="btn" href="https://www.nitw.ac.in" target="_blank">Visit Website</a>
+        </div>
+
+        <!-- College 3 -->
+        <div class="college-card">
+            <h2>VIT University</h2>
+            <p class="info">Location: Bengaluru, Karnataka</p>
+            <p class="info">Established: 1980</p>
+            <p class="info">Type: Private College</p>
+            <p class="info">Courses: B.Sc, B.Com, BA</p>
+            <p class="info">Rating: ⭐ 4.1/5</p>
+            <a class="btn" href="https://vit.ac.in/" target="_blank">Visit Website</a>
+        </div>
+
+        <footer>
+            Static HTML Page — No backend required.  
+            Add more colleges by copying the card structure.
+        </footer>
+
+    </div>
+
+</body>
+</html>
